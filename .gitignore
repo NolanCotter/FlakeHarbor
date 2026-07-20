@@ -1,0 +1,6 @@
+/target/
+/.flakeharbor/
+*.db
+*.db-shm
+*.db-wal
+*.html

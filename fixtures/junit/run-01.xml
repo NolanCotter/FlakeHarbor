@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="unit.auth"><testcase name="always_passes" file="src/auth.rs" time="0.10"/><testcase name="always_fails" file="src/auth.rs" time="0.12"><failure type="AssertionError" message="expected token"/></testcase><testcase name="alternates" file="src/retry.rs" time="0.20"/><testcase name="skipped_case" time="0"><skipped message="not supported"/></testcase></testsuite>
+  <testsuite name="unit.api"><testcase name="duplicate_name" file="src/api.rs" time="0.10"/></testsuite>
+  <testsuite name="unit.web"><testcase name="duplicate_name" file="src/web.rs" time="0.11"/></testsuite>
+</testsuites>

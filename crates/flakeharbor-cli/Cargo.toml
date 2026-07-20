@@ -1,0 +1,25 @@
+[package]
+name = "flakeharbor-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "flakeharbor"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+clap_complete.workspace = true
+flakeharbor-core = { path = "../flakeharbor-core" }
+flakeharbor-report = { path = "../flakeharbor-report" }
+flakeharbor-storage = { path = "../flakeharbor-storage" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+walkdir.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

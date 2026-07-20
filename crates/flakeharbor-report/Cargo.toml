@@ -1,0 +1,12 @@
+[package]
+name = "flakeharbor-report"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+clap.workspace = true
+flakeharbor-core = { path = "../flakeharbor-core" }
+serde_json.workspace = true
+thiserror.workspace = true
